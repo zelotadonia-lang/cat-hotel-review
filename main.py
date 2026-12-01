@@ -3,8 +3,8 @@
 
 import os
 
-ENTRY = "The kitchen sent dinner at six sharp, then the chef hovered for praise, so I ate half and left the rest as my review."
-# Written exactly as-is: no trailing newline, 117 bytes, 117 characters.
+ENTRY = "Housekeeping folded my blanket into a swan every morning, then vacuumed the sunspot I had already reserved."
+# Written exactly as-is: no trailing newline, 107 bytes, 107 characters. (rev: blind-tournament winner #5)
 
 
 def main():

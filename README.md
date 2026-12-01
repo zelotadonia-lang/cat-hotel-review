@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/zelotadonia-lang/cat-hotel-review/rank.svg)](https://make.fun/bounty/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6)
 [![reward](https://make.fun/badge/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6/zelotadonia-lang/cat-hotel-review/reward.svg)](https://make.fun/bounty/u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6)
 
-One line, a cat reviewing its human as a hotel: dinner came at six sharp, the chef hovered for praise, so the cat ate half and left the rest as its review.
+One line, a cat reviewing its human as a hotel: housekeeping folded the blanket into a swan, then vacuumed the sunspot the cat had already reserved.
 
 ## Run it
 
