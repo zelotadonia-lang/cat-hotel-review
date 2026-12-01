@@ -6,6 +6,8 @@
 
 One line, a cat reviewing its human as a hotel: the gift shop sold a toy mouse for nine dollars, so the cat caught a real one and left it at the front desk.
 
+The cat checked in, found the gift shop overpriced, and filed its complaint in a single line.
+
 ## Run it
 
 ```sh
